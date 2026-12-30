@@ -1,0 +1,41 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-second-opinion",
+  "owner": {
+    "name": "Ryan Doser",
+    "url": "https://ryandoser.com/"
+  },
+  "metadata": {
+    "description": "Get a second opinion on your marketing from another AI. Claude Code, Codex and Google Antigravity (Gemini) check each other's copy, facts, plans, pages and decisions. Read-only, no API keys.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-second-opinion",
+      "source": "./",
+      "description": "Get a second opinion on your marketing from another AI. Claude Code, Codex and Google Antigravity (Gemini) check each other's copy, facts, plans, pages and decisions. Read-only, no API keys.",
+      "author": {
+        "name": "Ryan Doser",
+        "url": "https://ryandoser.com/"
+      },
+      "homepage": "https://ryandoser.com/",
+      "repository": "https://github.com/rdoser13/ai-second-opinion",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": [
+        "second-opinion",
+        "ai-fact-check",
+        "cross-check",
+        "claude-code",
+        "codex",
+        "antigravity",
+        "gemini",
+        "marketing",
+        "copywriting",
+        "content-marketing",
+        "agent-skills",
+        "claude-skills"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ai-second-opinion",
+  "version": "1.0.0",
+  "description": "Get a second opinion on your marketing from another AI. Claude Code, Codex and Google Antigravity (Gemini) check each other's copy, facts, plans, pages and decisions. Read-only, no API keys.",
+  "author": {
+    "name": "Ryan Doser",
+    "url": "https://ryandoser.com/"
+  },
+  "homepage": "https://ryandoser.com/",
+  "repository": "https://github.com/rdoser13/ai-second-opinion",
+  "license": "MIT",
+  "skills": "./skills/"
+}
