@@ -152,7 +152,7 @@ What I've tested: macOS, with Claude Code, Codex and Antigravity each asking and
 
 ## More free skills and guides
 
-- [Free AI Marketing Guide](https://guide.ryandoser.com/?src=github-ai-second-opinion): my free skills, tools and templates in one place
+- [Free AI Marketing Guide](https://guide.ryandoser.com/?utm_source=github-ai-second-opinion): my free skills, tools and templates in one place
 - [AI SEO Skills](https://github.com/rdoser13/ai-seo-skills): 12 free skills for Google and AI search
 - [Free Claude Skills](https://github.com/rdoser13/free-claude-skills): 16 free marketing skills
 - [How I use Claude Code and Codex together](https://ryandoser.com/claude-code-and-codex-together/)
